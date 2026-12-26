@@ -1,0 +1,34 @@
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+legal-agent-ai/venv/
+legal-agent-ai/__pycache__/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+legal-agent-ai/.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Agent
+.agents/
+
+# Local Netlify folder
+.netlify
